@@ -1,6 +1,6 @@
 // 1. Initialize Backend Connection
 const SUPABASE_URL = 'mcttbbzhhuteqwhtmsyu';
-const SUPABASE_KEY = 'YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_KEY = 'sb_publishable_ZavS4s8WXfT6X3AgoYQQHg_Bh625h3o';
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const noteInput = document.getElementById('noteInput');
